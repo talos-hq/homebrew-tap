@@ -6,18 +6,18 @@ class Clud < Formula
   license :cannot_represent
 
   on_macos do
-    url "https://github.com/talos-hq/clud/releases/download/2.8.78/clud-2.8.78-universal-apple-darwin"
-    sha256 "1de3e504243f47504a8d2dc713fe0ffa56bdc31838c67ea4369b937b642ef4ce"
+    url "https://github.com/talos-hq/clud/releases/download/2.8.96/clud-2.8.96-universal-apple-darwin"
+    sha256 "ff09e3147da340b874f482f4061e22ce4560a5bc9db2cef1eeb06036d613ec65"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/talos-hq/clud/releases/download/2.8.78/clud-2.8.78-aarch64-unknown-linux-musl"
-      sha256 "f87c2502ce84c7740889f26ac9d0a8f4f6658f89ccb2bf3c2c854fde3a62cc30"
+      url "https://github.com/talos-hq/clud/releases/download/2.8.96/clud-2.8.96-aarch64-unknown-linux-musl"
+      sha256 "100498e812f8855506db61bd4df9e5e66431aae8affc8c5042d5ca0ddbc3e478"
     end
     on_intel do
-      url "https://github.com/talos-hq/clud/releases/download/2.8.78/clud-2.8.78-x86_64-unknown-linux-musl"
-      sha256 "d9f398be135184ffedc19c51ef6eb41942739e1e944cfd37c63a47ae2d36dff6"
+      url "https://github.com/talos-hq/clud/releases/download/2.8.96/clud-2.8.96-x86_64-unknown-linux-musl"
+      sha256 "c59915dd74c2dfcdc564d4785e582404a644a44c0be78268aad8bf4b73270c67"
     end
   end
 
